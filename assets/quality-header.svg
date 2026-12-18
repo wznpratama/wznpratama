@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-labelledby="title description">
+  <title id="title">Wizan Pratama — Quality Engineering</title>
+  <desc id="description">A dark technical portfolio banner with a mint verification mark inside an orbital diagram.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#111d2b"/>
+      <stop offset="1" stop-color="#172333"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".78" cy=".48" r=".48">
+      <stop stop-color="#314a65" stop-opacity=".8"/>
+      <stop offset="1" stop-color="#172333" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gridFade">
+      <stop stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset=".48" stop-color="#ffffff" stop-opacity=".06"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity=".14"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#93a8c3" stroke-opacity=".13" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="gridMaskGradient">
+      <stop stop-color="white" stop-opacity="0"/>
+      <stop offset=".45" stop-color="white" stop-opacity=".25"/>
+      <stop offset="1" stop-color="white" stop-opacity=".9"/>
+    </linearGradient>
+    <mask id="gridMask">
+      <rect width="1000" height="300" fill="url(#gridMaskGradient)"/>
+    </mask>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#77f4c8"/>
+      <stop offset="1" stop-color="#60bce9"/>
+    </linearGradient>
+    <clipPath id="bounds"><rect width="1000" height="300" rx="16"/></clipPath>
+  </defs>
+  <g clip-path="url(#bounds)">
+    <rect width="1000" height="300" fill="url(#background)"/>
+    <rect width="1000" height="300" fill="url(#glow)"/>
+    <rect width="1000" height="300" fill="url(#grid)" mask="url(#gridMask)"/>
+    <rect x="12.5" y="12.5" width="975" height="275" rx="9" fill="none" stroke="#71839a" stroke-opacity=".28"/>
+    <g fill="none" stroke="#82e6c6" stroke-width="1.5" stroke-opacity=".75">
+      <path d="M12 31V21q0-9 9-9h12M967 12h12q9 0 9 9v10M12 269v10q0 9 9 9h12M967 288h12q9 0 9-9v-10"/>
+    </g>
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+      <circle cx="52" cy="53" r="4" fill="#77f4c8"/>
+      <text x="65" y="57" fill="#9de8ce" font-size="12" font-weight="600" letter-spacing="2">WZN / ENGINEERING PORTFOLIO</text>
+    </g>
+    <text x="48" y="145" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="66" font-weight="700" letter-spacing="-3">Wizan Pratama</text>
+    <text x="51" y="187" fill="#c3cfdf" font-family="Arial, Helvetica, sans-serif" font-size="25" letter-spacing=".1">Quality engineering &amp; test automation</text>
+    <path d="M51 219H553" stroke="#70839b" stroke-opacity=".45"/>
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="1.5" fill="#c2d2e2">
+      <path d="M52 241l4 4-4 4-4-4z" fill="#77f4c8"/>
+      <text x="65" y="249">E2E</text>
+      <path d="M148 241l4 4-4 4-4-4z" fill="#77f4c8"/>
+      <text x="161" y="249">API</text>
+      <path d="M244 241l4 4-4 4-4-4z" fill="#77f4c8"/>
+      <text x="257" y="249">CI/CD</text>
+    </g>
+    <g transform="translate(780 150)" fill="none">
+      <circle r="119" stroke="#93a8c3" stroke-opacity=".28"/>
+      <circle r="105" stroke="#93a8c3" stroke-opacity=".45" stroke-dasharray="2 5"/>
+      <circle r="90" stroke="#8aa0bd" stroke-opacity=".35"/>
+      <circle r="70" stroke="#87d9ce" stroke-opacity=".35"/>
+      <circle r="51" stroke="#84e6c9" stroke-opacity=".55"/>
+      <path d="M-119 0h238M0-119v238" stroke="#a2b7ce" stroke-opacity=".26" stroke-dasharray="3 5"/>
+      <path d="M-84-84A119 119 0 0 1 84-84M84 84A119 119 0 0 1-84 84" stroke="#74efc4" stroke-width="2"/>
+      <path d="M-78 42A90 90 0 0 1-77-46M79-43A90 90 0 0 1 77 46" stroke="#a3aaff" stroke-width="2"/>
+      <path d="M-35 0L0-35 35 0 0 35Z" fill="#203b45" stroke="url(#accent)" stroke-width="2"/>
+      <path d="M-15 0l10 10 21-23" stroke="#77f4c8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="-84" cy="-84" r="5" fill="#77f4c8" stroke="#172333" stroke-width="2"/>
+      <circle cx="84" cy="84" r="5" fill="#77f4c8" stroke="#172333" stroke-width="2"/>
+      <circle cx="79" cy="-43" r="4" fill="#a3aaff" stroke="#172333" stroke-width="2"/>
+      <path d="M-127 0h12M115 0h12M0-127v12M0 115v12" stroke="#9fb5ca" stroke-width="1.5"/>
+    </g>
+  </g>
+</svg>
